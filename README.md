@@ -13,7 +13,7 @@
 <a href="https://www.linkedin.com/in/amarnadh-karpurapu-47094321b/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:amarnadh.karpurapu.032001@gmail.com@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=amarnadh.karpurapu.032001@gmail.com@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <img src="https://img.shields.io/badge/Open%20To-AI%20%2F%20GenAI%20%2F%20LLM%20Roles-0FA36B?style=for-the-badge&logo=target&logoColor=white" alt="Open To" />
