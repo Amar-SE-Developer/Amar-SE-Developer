@@ -1,249 +1,205 @@
-# 👋 Hi, I'm Amarnadh
+<!-- ==================== ANIMATED HERO BANNER ==================== -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider line" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Animated futuristic AI engineering banner" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=900&height=55&lines=Hi%2C+I'm+Amarnadh+%E2%9A%A1;AI+Engineer+%7C+SAP+BTP+GEN+AI+Developer;Building+Agentic+AI+%26+Production+LLMs;RAG+%7C+LangGraph+%7C+Tool+Calling+%7C+Evals+%7C+MCP&v=2" alt="Typing animation" />
 
-### AI Engineer in the Making | SAP BTP LLM Developer | Generative & Agentic AI
+<br />
 
-I build intelligent applications that bridge **LLMs, software engineering, and real-world business problems.**
+<a href="https://github.com/Amar-SE-Developer">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20Work-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/amarnadh-karpurapu-47094321b/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:amarnadh.karpurapu.032001@gmail.com@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<img src="https://img.shields.io/badge/Open%20To-AI%20%2F%20GenAI%20%2F%20LLM%20Roles-0FA36B?style=for-the-badge&logo=target&logoColor=white" alt="Open To" />
 
-Currently working with **SAP BTP, Python, Generative AI, RAG, and Agentic Workflows** — exploring how AI agents can make applications smarter, more autonomous, and impactful.
+<br />
+<br />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=36BCF7&center=true&vCenter=true&width=900&height=55&lines=SAP+BTP+%7C+LLM+Application+Developer;Engineering+Intelligent+AI+Applications;Generative+AI+%7C+RAG+%7C+Agentic+Workflows;Python+%7C+LLMs+%7C+LangChain+%7C+LangGraph;Exploring+MCP+%26+the+Future+of+AI+Agents;Turning+Complex+Problems+into+AI-Powered+Solutions" alt="Animated AI engineering introduction" />
-</p>
+> **"Convert complex enterprise problems into reliable, evaluated, production-grade AI."**
 
-<p align="center">
-  <a href="https://github.com/Amar-SE-Developer">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/amarnadh-karpurapu-47094321b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Generative%20AI%20%26%20LLMs-8A2BE2?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Building-Agentic%20AI-0FA36B?style=for-the-badge" alt="Building" />
-</p>
+| 👨‍💻 Current Role | 🎯 Target Roles | ☁️ Enterprise & Cloud | 📍 Location |
+| :---: | :---: | :---: | :---: |
+| **SAP BTP GEN AI Developer**<br>@ **EY GDS** · *2+ YOE* | AI / GenAI Engineer<br>LLM Engineer · Applied AI | SAP BTP · SAP AI Core<br>AWS · Azure AI · GCP | India (IST) |
 
----
+**Core Focus:** `Generative AI` · `Agentic Workflows` · `Enterprise RAG` · `LLM Evals` · `Responsible AI` · `LLMOps`
 
-### ⚡ What I Do
-
-- 🤖 Develop LLM-powered applications and AI-driven workflows.
-- 🧠 Explore RAG, prompt engineering, LangChain, and LangGraph.
-- 🔗 Integrate AI capabilities with enterprise platforms and backend services.
-- 🛠️ Build practical solutions using Python and SAP BTP.
-- 🚀 Explore MCP, AI agents, and emerging Generative AI technologies.
-
----
-
-## 🚀 About Me
-
-I'm an **AI / LLM Developer** currently working as an **SAP BTP LLM Developer at EY**, with professional experience in developing AI-powered enterprise applications using Python, Generative AI, and cloud technologies.
-
-I enjoy building intelligent applications that combine Large Language Models, Agentic AI, and backend engineering to solve real-world problems.
-
-- 💼 Currently working on enterprise AI solutions using SAP BTP and LLMs.
-- 🤖 Interested in Generative AI, Agentic AI, AI Agents, and Machine Learning.
-- 🧠 Exploring RAG architectures, LangChain, LangGraph, and Model Context Protocol (MCP).
-- ☁️ Exploring cloud-based AI development across AWS, Microsoft Azure, Google Cloud, and SAP BTP.
-- 🔬 Interested in building practical AI applications and experimenting with emerging technologies.
-- 🎯 Career interests: GenAI Engineer | AI Engineer | LLM Engineer | ML Engineer.
-
-**My goal:** Build scalable, intelligent, and production-oriented AI systems that create real-world impact.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ What I Build
 
-### 💻 Programming & Backend
+- **Enterprise LLM Applications:** Multi-model pipelines (OpenAI & Anthropic) integrated with Python microservices and SAP BTP / CAPM backends.
+- **Autonomous Agentic Workflows:** Stateful `LangGraph` agents with function/tool calling, structured outputs, human-in-the-loop checkpoints, and `MCP` tool integrations.
+- **Grounded & Evaluated AI:** Designing RAG pipelines, regression evals, guardrails, and cost/latency optimizations built for real enterprise reliability.
 
+---
+
+## 🛠️ Technical Skills & Icon Matrix
+
+### 🤖 Generative AI, LLMs & Agentic Orchestration
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
-</p>
-
-- Python
-- SQL
-- Flask
-- REST APIs
-- Backend Development
-
-### 🤖 Generative AI & LLM Engineering
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_GPT--4o_/_5o-0F172A?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic_Claude_3.7_/_4.5-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langgraph&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/MCP_Protocol-2563EB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI_Agents-FF6F61?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
 </p>
 
-- Large Language Models (LLMs)
-- Generative AI Applications
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI & Multi-Agent Systems
-- LangChain & LangGraph
-- Prompt Engineering
-- Model Context Protocol (MCP)
-- MCP Servers & Tool Integrations
-- LLM Integration & Orchestration
-- AI Agents & Function Calling
-- Natural Language Processing (NLP)
-- LLM Application Development
+- **LLM Engineering:** Prompt & Context Engineering, Multi-Model Routing, Function & Tool Calling, Structured Outputs (`JSON Schema` / `Pydantic`), Token, Cost & Latency Optimization.
+- **Agentic AI:** Multi-Agent Systems (`LangGraph`, `LangChain`), Workflow Orchestration, Human-in-the-Loop (HITL), Error Recovery & Retry Logic, **Model Context Protocol (MCP)** Servers & Tool Integrations.
 
-### 🧠 AI & Machine Learning
-
+### 📚 Advanced RAG, Vector Databases & Knowledge Systems
 <p align="left">
-  <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/CNN-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OCR-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Enterprise_RAG-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hybrid_Search_(BM25+Vector)-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SAP_HANA_Vector-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector_/_Qdrant_/_Pinecone-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChromaDB_/_FAISS-7C3AED?style=for-the-badge" />
 </p>
 
-- Machine Learning Fundamentals
-- Deep Learning
-- Convolutional Neural Networks (CNN)
-- Optical Character Recognition (OCR)
-- Image & Audio Processing
-- InceptionV3 & VGG16
-- Model Training & Evaluation
+- Document Parsing & OCR Pipelines, Semantic Chunking, Hybrid Retrieval, Metadata Filtering, Cross-Encoder Reranking, Grounded Citations, Information Extraction & Legacy Codebase Indexing.
 
-### ☁️ Cloud & Enterprise Platforms
-
+### 🧪 Evals, Observability, Fine-Tuning & Responsible AI
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
+  <img src="https://img.shields.io/badge/LLM_Evals_(RAGAS_/_DeepEval)-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangSmith_/_Langfuse-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Fine--Tuning_(LoRA_/_QLoRA)-EC4899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Responsible_AI_&_Guardrails-EF4444?style=for-the-badge" />
+</p>
+
+- **Evaluation & Observability:** Regression Test Suites, LLM-as-a-Judge, RAG Metrics (Faithfulness, Context Precision/Recall), Agent Trajectory & Tool-Selection Evals, Prompt Tracing.
+- **Fine-Tuning & Adaptation:** Supervised Fine-Tuning (`SFT`), Parameter-Efficient Fine-Tuning (`PEFT`, `LoRA`, `QLoRA`), Alignment (`DPO`), Strategic *RAG vs. Fine-Tuning* Trade-off Analysis.
+- **AI Governance & Security:** Responsible AI, Hallucination Mitigation, Prompt-Injection Defense, OWASP LLM Top 10 Awareness, Data Privacy & Enterprise Compliance Readiness.
+
+### 💻 Programming, Backend, Cloud & Enterprise Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,html,css,mysql,git,github,vscode,postman,aws,azure,gcp" />
+</p>
+<p align="left">
   <img src="https://img.shields.io/badge/SAP_BTP-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
   <img src="https://img.shields.io/badge/SAP_AI_Core-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
+  <img src="https://img.shields.io/badge/SAP_CAPM-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
   <img src="https://img.shields.io/badge/SAP_HANA-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
+  <img src="https://img.shields.io/badge/SAP_Cloud_Foundry-0FA6D8?style=for-the-badge&logo=sap&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
 </p>
 
-- SAP Business Technology Platform (SAP BTP)
-- SAP AI Core
-- SAP HANA
-- SAP Cloud Foundry
-- Amazon Web Services (AWS – S3)
-- Microsoft Azure
-- Google Cloud Platform (GCP)
-- Cloud-Based AI Application Development
+- **Backend & DevOps:** Python (Async, OOP, Data Pipelines), SQL, Flask, FastAPI, RESTful APIs, Microservices, CI/CD.
+- **Enterprise & Cloud:** SAP BTP, SAP AI Core, SAP HANA, SAP Cloud Foundry, SAP CAP (CAPM), AWS (S3), Microsoft Azure, Google Cloud Platform (GCP).
 
-### 📊 Data Science & Processing
-
+### 📊 Data Science, Deep Learning & Developer Tools
 <p align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
-
-- Pandas
-- NumPy
-- Matplotlib
-- Data Preprocessing
-- Data Analysis & Visualization
-- Exploratory Data Analysis (EDA)
-
-### 🔧 Tools & Development Ecosystem
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://img.shields.io/badge/TensorFlow_/_CNN-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/OCR_/_NLP-008080?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP_Tools-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API_Development-009688?style=for-the-badge" />
 </p>
 
-- Git & GitHub
-- Visual Studio Code
-- GitHub Copilot
-- Postman
-- MCP-Compatible AI Tools & Integrations
-- API Development & Testing
-- LLM Development Tools
-- AI-Assisted Development
+---
+
+## 💼 Experience & Enterprise Systems
+
+### **SAP BTP GEN AI Developer** | **EY GDS**
+*December 2024 – Present · 2+ Years Experience*
+
+- Engineered AI-powered enterprise applications integrating Large Language Models with Python-based backend services.
+- Designed and implemented REST APIs using **Flask** to expose LLM and agentic capabilities for internal enterprise modules.
+- Built scalable data preprocessing pipelines using **Pandas** and **NumPy** to support ML and LLM workflows.
+- Collaborated with cross-functional teams to deploy, monitor, and manage AI solutions across **SAP BTP** and **AWS** cloud environments.
 
 ---
 
-## 💼 Professional Experience
+## 🚀 Featured Projects
 
-### SAP BTP LLM Developer | EY GDS
-**December 2024 – Present**
+### 1. Transformation Sprint Platform – Reverse Engineering Module *(EY GDS)*
+```text
+[ Legacy ABAP Code ] ──► [ SAP CAPM + BTP ] ──► [ Agentic LLM Pipeline ] ──► [ Summarized & Detailed Specs ]
+                                                  (GPT-4o/5o · Claude 3.7/4.5/Haiku)
+```
+> **Stack:** `SAP BTP` `CAPM` `Agentic Workflows` `GPT-4o-mini` `GPT-5o-mini` `Claude Sonnet 3.7 / 4.5` `Claude Haiku 4.5` `Prompt Engineering`
 
-Working on enterprise AI solutions and intelligent application development.
-
-**Key Contributions:**
-
-- Developed AI-powered applications by integrating Large Language Models with Python-based backend services.
-- Designed and implemented REST APIs using Flask to expose AI capabilities for enterprise applications.
-- Built data preprocessing pipelines using Pandas and NumPy to support AI/ML workflows.
-- Worked with SAP BTP services and AWS cloud environments to support AI solution deployment and integration.
-- Explored LLM-powered workflows for enterprise automation and intelligent document processing.
-
-### Featured Enterprise Project
-
-**Transformation Sprint Platform – Reverse Engineering Module**
-
-*Technologies: SAP BTP, CAPM, Agentic Workflows, LLMs, GPT, Claude*
-
-- Contributed to an enterprise solution that generates functional and technical documentation from legacy ABAP code.
-- Integrated SAP BTP services with CAPM backend services.
-- Developed LLM-powered code understanding workflows to analyse legacy programs, business logic, and dependencies.
-- Worked with multiple LLMs, including GPT-4o-mini and Anthropic Claude models.
-- Designed agentic workflows for automated code analysis and documentation generation.
-- Supported two documentation formats:
-  - **Summarized Specification:** Concise, one-page functional summaries.
-  - **Detailed Specification:** Comprehensive functional and technical documentation, including program logic, data flow, and dependencies.
-- Worked on prompt engineering and structured output generation to improve documentation quality.
-
-*Note: This is a high-level description of enterprise work. Proprietary source code, internal architecture, and confidential information are not included.*
+- Built an automated enterprise solution generating functional and technical documentation from legacy ABAP code.
+- Integrated **SAP BTP** services with **CAPM** backend services for scalable document-generation orchestration.
+- Implemented multi-model LLM code-understanding pipelines across **OpenAI (GPT-4o-mini, GPT-5o-mini)** and **Anthropic (Claude Sonnet 3.7, Claude Sonnet 4.5, Haiku 4.5)**.
+- Designed **Agentic workflows** to extract business logic, data flows, and cross-program dependencies.
+- Delivered two structured templates: **Summarized Specification** (concise 1-page executive overview) and **Detailed Specification** (comprehensive multi-page functional & technical docs).
 
 ---
 
-## 🚀 Projects
+### 2. Enterprise Multi-Module Agentic AI Platform *(EY GDS)*
+```text
+[ User Intent ] ──► [ LangGraph Orchestrator ] ──► [ Tool / Function Calling ] ──► [ Multi-Module Actions ]
+```
+> **Stack:** `Python` `Generative AI` `LLMs` `LangGraph` `Agentic AI` `Tool Calling` `Function Calling` `LLM Orchestration`
 
-### 1. GenAI & LLM Engineering Projects
-*Coming soon – Building practical projects from scratch.*
+- Contributing to a beta-stage enterprise AI platform powering multiple business modules via unified LLM workflows.
+- Designed and implemented **Agentic AI workflows** to coordinate multi-step tasks and execute module-specific operations.
+- Built **tool calling & function calling** layers enabling LLMs to interact safely with application tools for context-aware execution.
+- Engineered reusable, modular AI workflow components to accelerate onboarding across diverse enterprise modules.
 
-Planned areas:
+---
 
-- RAG-based intelligent document assistant.
-- Multi-agent AI research assistant using LangGraph.
-- MCP-powered AI assistant with external tool integrations.
-- Enterprise knowledge-base chatbot.
-- LLM evaluation and prompt optimization framework.
+### 3. Diagnosing Alzheimer’s Dementia with Deep Learning *(Academic)*
+> **Stack:** `Python` `Deep Learning` `CNN` `InceptionV3` `VGG16` `Image & Audio Processing`
 
-### 2. Alzheimer’s Dementia Detection Using Deep Learning
+- Built a multimodal deep learning system supporting early detection of Alzheimer’s Dementia using patient image and audio data.
+- Implemented and evaluated **CNN architectures (`InceptionV3`, `VGG16`)** for automated feature extraction and classification.
 
-**Technologies:** Python, CNN, Deep Learning, Image Processing, Audio Processing, InceptionV3, VGG16.
+---
 
-- Built a deep learning-based academic project to support early detection research for Alzheimer's dementia.
-- Implemented CNN architectures using InceptionV3 and VGG16.
-- Applied image and audio processing techniques.
-- Performed data preprocessing, model training, and evaluation.
+### 4. Upcoming Open-Source Builds *(In Progress Lab)*
+| Project | Planned Stack | Goal |
+| :--- | :--- | :--- |
+| **Hybrid RAG + Eval Engine** | `FastAPI` `Qdrant` `BM25` `RAGAS` | Grounded Q&A with reranking, citations & automated LLM-as-a-Judge tests |
+| **Multi-Agent Research Assistant** | `LangGraph` `MCP` `Langfuse` | Stateful agent with external tool servers, HITL approval & tracing |
+| **Fine-Tuned Domain Extractor** | `LoRA/QLoRA` `Hugging Face` | Small LLM fine-tuned & benchmarked against frontier APIs for cost/latency |
+| **Production AI Gateway** | `FastAPI` `Docker` `Pydantic` | Async streaming microservice with caching & prompt-injection guardrails |
 
 ---
 
 ## 🎓 Certifications
 
-- Microsoft Azure AI Fundamentals (AI-900)
-- SAP Generative AI Developer
-- GitHub Copilot
-- Generative AI Technologies
-- Prompt Engineering
-- Python Programming
-- HTML & CSS
+| Certification | Domain |
+| :--- | :--- |
+| **SAP Business AI Platform** | SAP Business AI, Enterprise AI Platform & Integration |
+| **SAP Generative AI Developer** | Enterprise AI, Generative AI Applications |
+| **SAP Joule Studio Developer** | Joule Work, Joule Studio, Agent Creation & Extensions |
+| **OpenAI Practitioner** | ChatGPT Solutions, Codex Solutions & Cyber Solutions |
+| **Microsoft Azure AI Fundamentals (AI-900)** | Cloud AI, Machine Learning, Responsible AI |
+| **GitHub Copilot** | AI Pair Programming & Software Productivity |
+| **Generative AI Technologies** | LangChain, LangGraph, Agentic AI Systems |
+| **Prompt Engineering** | LLM Prompt Design & Optimization |
+| **Python Programming** | AI/ML Development & Automation |
+| **HTML & CSS** | Frontend Web Development |
 
 ---
 
-## 🎓 Education
+## 🏫 Education & Profile
 
-**Bachelor of Technology – Computer Science and Engineering**
+**B.Tech – Computer Science and Engineering** · *Seshadri Rao Gudlavalleru Engineering College*  
+**2020 – 2024** · **CGPA: 9.12 / 10**
 
-Seshadri Rao Gudlavalleru Engineering College  
-2020 – 2024 | CGPA: 9.12 / 10
+- **Languages:** English, Telugu
+- **Strengths:** Decision Making · Analytical Thinking · Problem-Solving · Rapid Tech Adoption
+- **Beyond Code:** Exploring New Technologies · Drawing · Listening to Music · Cooking
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Telemetry
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Amar-SE-Developer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
@@ -253,10 +209,6 @@ Seshadri Rao Gudlavalleru Engineering College
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=Amar-SE-Developer&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-## 🐍 My Contribution Snake
 
 <p align="center">
   <picture>
@@ -268,31 +220,7 @@ Seshadri Rao Gudlavalleru Engineering College
 
 ---
 
-## 🤝 Let's Connect & Build Something Intelligent!
-
-I'm always excited to connect with **AI engineers, developers, innovators, and technology enthusiasts** who are passionate about Generative AI, LLMs, Machine Learning, and Agentic Systems.
-
-Whether it's exchanging ideas, exploring emerging AI technologies, collaborating on projects, or discussing exciting opportunities — **I'd love to hear from you!**
-
 <p align="center">
-  <a href="mailto:amarnadh.karpurapu.032001@gmail.com@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/amarnadh-karpurapu-47094321b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Amar-SE-Developer">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Divider line" />
+  <sub><i>"Building intelligent systems today that think, verify, govern, and scale tomorrow."</i> ⚡</sub>
 </p>
-
-<p align="center">
-  <i>Always learning. Always building. Always exploring what's next in AI. 🚀</i>
-</p>
-
----
-
-<p align="center">
-  <sub>⭐ If you find my work interesting, consider following me and exploring my repositories!</sub>
-</p>
-
